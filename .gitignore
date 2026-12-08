@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Package manager lockfiles / caches (keep package-lock.json if generated)
+.npm
+.yarn/
+yarn-error.log*
+npm-debug.log*
+pnpm-debug.log*
+bun.lock
+bun.lockb
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build & test outputs
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+
+# OS & editor metadata
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
